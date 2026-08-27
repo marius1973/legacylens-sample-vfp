@@ -1,0 +1,1898 @@
+{
+  "Modules": [
+    {
+      "SourceName": "rpt_clientesmorosos.prg",
+      "TotalLinesOfCode": 6,
+      "Routines": [
+        {
+          "Name": "ReporteClientesMorosos",
+          "Kind": "procedure",
+          "LinesOfCode": 3,
+          "StatementCount": 3,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 1,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "rpt_resumenejecutivo.prg",
+      "TotalLinesOfCode": 8,
+      "Routines": [
+        {
+          "Name": "ReporteResumenEjecutivo",
+          "Kind": "procedure",
+          "LinesOfCode": 5,
+          "StatementCount": 5,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 2,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "rpt_inventariovalorizado.prg",
+      "TotalLinesOfCode": 6,
+      "Routines": [
+        {
+          "Name": "ReporteInventarioValorizado",
+          "Kind": "procedure",
+          "LinesOfCode": 3,
+          "StatementCount": 3,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 1,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "rpt_ventasporproducto.prg",
+      "TotalLinesOfCode": 7,
+      "Routines": [
+        {
+          "Name": "ReporteVentasPorProducto",
+          "Kind": "procedure",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "vta_reportediario.prg",
+      "TotalLinesOfCode": 7,
+      "Routines": [
+        {
+          "Name": "ReporteVentasDiario",
+          "Kind": "procedure",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "vta_anularfactura.prg",
+      "TotalLinesOfCode": 7,
+      "Routines": [
+        {
+          "Name": "AnularFactura",
+          "Kind": "procedure",
+          "LinesOfCode": 3,
+          "StatementCount": 3,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 1,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "vta_calcularsubtotal.prg",
+      "TotalLinesOfCode": 4,
+      "Routines": [
+        {
+          "Name": "CalcularSubtotal",
+          "Kind": "function",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "vta_validarcredito.prg",
+      "TotalLinesOfCode": 6,
+      "Routines": [
+        {
+          "Name": "ValidarLimiteCredito",
+          "Kind": "function",
+          "LinesOfCode": 3,
+          "StatementCount": 3,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 2,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "vta_notacreditogenerar.prg",
+      "TotalLinesOfCode": 9,
+      "Routines": [
+        {
+          "Name": "GenerarNotaCredito",
+          "Kind": "procedure",
+          "LinesOfCode": 6,
+          "StatementCount": 5,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 2,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "vta_calcularimpuestos.prg",
+      "TotalLinesOfCode": 19,
+      "Routines": [
+        {
+          "Name": "CalcularImpuestos",
+          "Kind": "function",
+          "LinesOfCode": 16,
+          "StatementCount": 11,
+          "CyclomaticComplexity": 4,
+          "MaxNestingDepth": 2,
+          "FanOut": 0,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "vta_generarfactura.prg",
+      "TotalLinesOfCode": 45,
+      "Routines": [
+        {
+          "Name": "GenerarFactura",
+          "Kind": "procedure",
+          "LinesOfCode": 62,
+          "StatementCount": 32,
+          "CyclomaticComplexity": 8,
+          "MaxNestingDepth": 6,
+          "FanOut": 10,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cnt_generarasiento.prg",
+      "TotalLinesOfCode": 12,
+      "Routines": [
+        {
+          "Name": "GenerarAsientoContable",
+          "Kind": "procedure",
+          "LinesOfCode": 9,
+          "StatementCount": 6,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 2,
+          "FanIn": 4
+        }
+      ]
+    },
+    {
+      "SourceName": "cnt_cierremes.prg",
+      "TotalLinesOfCode": 49,
+      "Routines": [
+        {
+          "Name": "CerrarMesContable",
+          "Kind": "procedure",
+          "LinesOfCode": 66,
+          "StatementCount": 34,
+          "CyclomaticComplexity": 8,
+          "MaxNestingDepth": 7,
+          "FanOut": 6,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cnt_reversarasiento.prg",
+      "TotalLinesOfCode": 11,
+      "Routines": [
+        {
+          "Name": "ReversarAsiento",
+          "Kind": "procedure",
+          "LinesOfCode": 7,
+          "StatementCount": 6,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 1,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cnt_validarpartidadoble.prg",
+      "TotalLinesOfCode": 4,
+      "Routines": [
+        {
+          "Name": "ValidarPartidaDoble",
+          "Kind": "function",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "inv_kardex.prg",
+      "TotalLinesOfCode": 58,
+      "Routines": [
+        {
+          "Name": "ActualizarKardex",
+          "Kind": "procedure",
+          "LinesOfCode": 59,
+          "StatementCount": 36,
+          "CyclomaticComplexity": 13,
+          "MaxNestingDepth": 5,
+          "FanOut": 5,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "inv_alertastock.prg",
+      "TotalLinesOfCode": 6,
+      "Routines": [
+        {
+          "Name": "GenerarAlertaStock",
+          "Kind": "procedure",
+          "LinesOfCode": 3,
+          "StatementCount": 2,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 1,
+          "FanIn": 2
+        }
+      ]
+    },
+    {
+      "SourceName": "inv_validarminimo.prg",
+      "TotalLinesOfCode": 9,
+      "Routines": [
+        {
+          "Name": "ValidarStockMinimo",
+          "Kind": "function",
+          "LinesOfCode": 6,
+          "StatementCount": 5,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 1,
+          "FanIn": 2
+        }
+      ]
+    },
+    {
+      "SourceName": "inv_aplicardescuento.prg",
+      "TotalLinesOfCode": 9,
+      "Routines": [
+        {
+          "Name": "AplicarDescuentoVolumen",
+          "Kind": "function",
+          "LinesOfCode": 6,
+          "StatementCount": 5,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 0,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "inv_revaluarstock.prg",
+      "TotalLinesOfCode": 10,
+      "Routines": [
+        {
+          "Name": "RevaluarStockMensual",
+          "Kind": "procedure",
+          "LinesOfCode": 8,
+          "StatementCount": 6,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 2,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "inv_calcularvalor.prg",
+      "TotalLinesOfCode": 11,
+      "Routines": [
+        {
+          "Name": "CalcularValorStock",
+          "Kind": "function",
+          "LinesOfCode": 8,
+          "StatementCount": 6,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 0,
+          "FanIn": 3
+        }
+      ]
+    },
+    {
+      "SourceName": "cat_categorias.prg",
+      "TotalLinesOfCode": 12,
+      "Routines": [
+        {
+          "Name": "ValidarCategoria",
+          "Kind": "function",
+          "LinesOfCode": 6,
+          "StatementCount": 5,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 0,
+          "FanIn": 1
+        },
+        {
+          "Name": "ListarCategorias",
+          "Kind": "procedure",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cat_productos_consulta.prg",
+      "TotalLinesOfCode": 5,
+      "Routines": [
+        {
+          "Name": "BuscarProducto",
+          "Kind": "function",
+          "LinesOfCode": 2,
+          "StatementCount": 2,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 3
+        }
+      ]
+    },
+    {
+      "SourceName": "cat_clientes_alta.prg",
+      "TotalLinesOfCode": 16,
+      "Routines": [
+        {
+          "Name": "AltaCliente",
+          "Kind": "procedure",
+          "LinesOfCode": 13,
+          "StatementCount": 9,
+          "CyclomaticComplexity": 3,
+          "MaxNestingDepth": 1,
+          "FanOut": 3,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cat_productos_baja.prg",
+      "TotalLinesOfCode": 4,
+      "Routines": [
+        {
+          "Name": "BajaProducto",
+          "Kind": "procedure",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cat_proveedores_consulta.prg",
+      "TotalLinesOfCode": 5,
+      "Routines": [
+        {
+          "Name": "BuscarProveedor",
+          "Kind": "function",
+          "LinesOfCode": 2,
+          "StatementCount": 2,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cat_clientes_consulta.prg",
+      "TotalLinesOfCode": 5,
+      "Routines": [
+        {
+          "Name": "BuscarCliente",
+          "Kind": "function",
+          "LinesOfCode": 2,
+          "StatementCount": 2,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 3
+        }
+      ]
+    },
+    {
+      "SourceName": "cat_proveedores_alta.prg",
+      "TotalLinesOfCode": 10,
+      "Routines": [
+        {
+          "Name": "AltaProveedor",
+          "Kind": "procedure",
+          "LinesOfCode": 7,
+          "StatementCount": 5,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 1,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cat_productos_alta.prg",
+      "TotalLinesOfCode": 10,
+      "Routines": [
+        {
+          "Name": "AltaProducto",
+          "Kind": "procedure",
+          "LinesOfCode": 7,
+          "StatementCount": 5,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 1,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "util_formatomoneda.prg",
+      "TotalLinesOfCode": 10,
+      "Routines": [
+        {
+          "Name": "FormatearMoneda",
+          "Kind": "function",
+          "LinesOfCode": 7,
+          "StatementCount": 5,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 0,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "util_limpiartexto.prg",
+      "TotalLinesOfCode": 7,
+      "Routines": [
+        {
+          "Name": "LimpiarTexto",
+          "Kind": "function",
+          "LinesOfCode": 4,
+          "StatementCount": 4,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "util_diashabiles.prg",
+      "TotalLinesOfCode": 13,
+      "Routines": [
+        {
+          "Name": "DiasHabiles",
+          "Kind": "function",
+          "LinesOfCode": 10,
+          "StatementCount": 8,
+          "CyclomaticComplexity": 3,
+          "MaxNestingDepth": 2,
+          "FanOut": 0,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "util_esnumero.prg",
+      "TotalLinesOfCode": 4,
+      "Routines": [
+        {
+          "Name": "EsNumero",
+          "Kind": "function",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 2
+        }
+      ]
+    },
+    {
+      "SourceName": "util_mayusculas.prg",
+      "TotalLinesOfCode": 4,
+      "Routines": [
+        {
+          "Name": "Mayusculas",
+          "Kind": "function",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "util_validarcedula.prg",
+      "TotalLinesOfCode": 4,
+      "Routines": [
+        {
+          "Name": "ValidarCedula",
+          "Kind": "function",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 1,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "util_validarruc.prg",
+      "TotalLinesOfCode": 4,
+      "Routines": [
+        {
+          "Name": "ValidarRUC",
+          "Kind": "function",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 1,
+          "FanIn": 2
+        }
+      ]
+    },
+    {
+      "SourceName": "util_logmensaje.prg",
+      "TotalLinesOfCode": 5,
+      "Routines": [
+        {
+          "Name": "LogMensaje",
+          "Kind": "procedure",
+          "LinesOfCode": 2,
+          "StatementCount": 2,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 1,
+          "FanIn": 8
+        }
+      ]
+    },
+    {
+      "SourceName": "util_generarcodigo.prg",
+      "TotalLinesOfCode": 6,
+      "Routines": [
+        {
+          "Name": "GenerarCodigo",
+          "Kind": "function",
+          "LinesOfCode": 3,
+          "StatementCount": 3,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 3
+        }
+      ]
+    },
+    {
+      "SourceName": "util_formatofecha.prg",
+      "TotalLinesOfCode": 6,
+      "Routines": [
+        {
+          "Name": "FormatearFecha",
+          "Kind": "function",
+          "LinesOfCode": 3,
+          "StatementCount": 3,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "cxc_registrarpago.prg",
+      "TotalLinesOfCode": 9,
+      "Routines": [
+        {
+          "Name": "RegistrarPago",
+          "Kind": "procedure",
+          "LinesOfCode": 5,
+          "StatementCount": 4,
+          "CyclomaticComplexity": 2,
+          "MaxNestingDepth": 1,
+          "FanOut": 2,
+          "FanIn": 0
+        }
+      ]
+    },
+    {
+      "SourceName": "cxc_conciliacion.prg",
+      "TotalLinesOfCode": 14,
+      "Routines": [
+        {
+          "Name": "ConciliarPagos",
+          "Kind": "procedure",
+          "LinesOfCode": 11,
+          "StatementCount": 9,
+          "CyclomaticComplexity": 3,
+          "MaxNestingDepth": 2,
+          "FanOut": 1,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "cxc_antiguedadsaldos.prg",
+      "TotalLinesOfCode": 42,
+      "Routines": [
+        {
+          "Name": "ReporteAntiguedadSaldos",
+          "Kind": "procedure",
+          "LinesOfCode": 40,
+          "StatementCount": 23,
+          "CyclomaticComplexity": 10,
+          "MaxNestingDepth": 8,
+          "FanOut": 2,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "cxc_enviarrecordatorio.prg",
+      "TotalLinesOfCode": 4,
+      "Routines": [
+        {
+          "Name": "EnviarRecordatorioPago",
+          "Kind": "procedure",
+          "LinesOfCode": 1,
+          "StatementCount": 1,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 1,
+          "FanIn": 1
+        }
+      ]
+    },
+    {
+      "SourceName": "cxc_calcularsaldo.prg",
+      "TotalLinesOfCode": 5,
+      "Routines": [
+        {
+          "Name": "CalcularSaldoCliente",
+          "Kind": "function",
+          "LinesOfCode": 2,
+          "StatementCount": 2,
+          "CyclomaticComplexity": 1,
+          "MaxNestingDepth": 0,
+          "FanOut": 0,
+          "FanIn": 4
+        }
+      ]
+    }
+  ],
+  "Findings": [
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "rpt_clientesmorosos.prg",
+      "RoutineName": "ReporteClientesMorosos",
+      "Line": 4,
+      "Message": "SQL SELECT embebido directamente en ReporteClientesMorosos (linea 4) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "rpt_resumenejecutivo.prg",
+      "RoutineName": "ReporteResumenEjecutivo",
+      "Line": 5,
+      "Message": "SQL SELECT embebido directamente en ReporteResumenEjecutivo (linea 5) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "rpt_resumenejecutivo.prg",
+      "RoutineName": "ReporteResumenEjecutivo",
+      "Line": 6,
+      "Message": "SQL SELECT embebido directamente en ReporteResumenEjecutivo (linea 6) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "rpt_resumenejecutivo.prg",
+      "RoutineName": "ReporteResumenEjecutivo",
+      "Line": 7,
+      "Message": "SQL SELECT embebido directamente en ReporteResumenEjecutivo (linea 7) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "rpt_inventariovalorizado.prg",
+      "RoutineName": "ReporteInventarioValorizado",
+      "Line": 4,
+      "Message": "SQL SELECT embebido directamente en ReporteInventarioValorizado (linea 4) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "rpt_ventasporproducto.prg",
+      "RoutineName": "ReporteVentasPorProducto",
+      "Line": 5,
+      "Message": "SQL SELECT embebido directamente en ReporteVentasPorProducto (linea 5) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "vta_reportediario.prg",
+      "RoutineName": "ReporteVentasDiario",
+      "Line": 5,
+      "Message": "SQL SELECT embebido directamente en ReporteVentasDiario (linea 5) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "vta_anularfactura.prg",
+      "RoutineName": "AnularFactura",
+      "Line": 6,
+      "Message": "SQL UPDATE embebido directamente en AnularFactura (linea 6) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "vta_notacreditogenerar.prg",
+      "RoutineName": "GenerarNotaCredito",
+      "Line": 7,
+      "Message": "SQL INSERT embebido directamente en GenerarNotaCredito (linea 7) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "vta_generarfactura.prg",
+      "RoutineName": "GenerarFactura",
+      "Line": 61,
+      "Message": "SQL INSERT embebido directamente en GenerarFactura (linea 61) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "vta_generarfactura.prg",
+      "RoutineName": "GenerarFactura",
+      "Line": 64,
+      "Message": "SQL INSERT embebido directamente en GenerarFactura (linea 64) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "vta_generarfactura.prg",
+      "RoutineName": "GenerarFactura",
+      "Line": 67,
+      "Message": "SQL UPDATE embebido directamente en GenerarFactura (linea 67) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "deep-nesting",
+      "Severity": "high",
+      "ModuleName": "vta_generarfactura.prg",
+      "RoutineName": "GenerarFactura",
+      "Line": 48,
+      "Message": "GenerarFactura anida hasta 6 niveles (umbral configurado: 3) \u2014 dificil de razonar y de testear al migrar."
+    },
+    {
+      "DetectorId": "long-routine",
+      "Severity": "medium",
+      "ModuleName": "vta_generarfactura.prg",
+      "RoutineName": "GenerarFactura",
+      "Line": 15,
+      "Message": "GenerarFactura tiene 62 lineas (umbral configurado: 50) \u2014 candidata a dividir antes de migrar."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cnt_generarasiento.prg",
+      "RoutineName": "GenerarAsientoContable",
+      "Line": 9,
+      "Message": "SQL INSERT embebido directamente en GenerarAsientoContable (linea 9) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cnt_generarasiento.prg",
+      "RoutineName": "GenerarAsientoContable",
+      "Line": 11,
+      "Message": "SQL INSERT embebido directamente en GenerarAsientoContable (linea 11) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "cnt_cierremes.prg",
+      "RoutineName": "CerrarMesContable",
+      "Line": 27,
+      "Message": "SQL SELECT embebido directamente en CerrarMesContable (linea 27) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "cnt_cierremes.prg",
+      "RoutineName": "CerrarMesContable",
+      "Line": 32,
+      "Message": "SQL SELECT embebido directamente en CerrarMesContable (linea 32) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cnt_cierremes.prg",
+      "RoutineName": "CerrarMesContable",
+      "Line": 66,
+      "Message": "SQL UPDATE embebido directamente en CerrarMesContable (linea 66) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cnt_cierremes.prg",
+      "RoutineName": "CerrarMesContable",
+      "Line": 69,
+      "Message": "SQL INSERT embebido directamente en CerrarMesContable (linea 69) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "deep-nesting",
+      "Severity": "high",
+      "ModuleName": "cnt_cierremes.prg",
+      "RoutineName": "CerrarMesContable",
+      "Line": 62,
+      "Message": "CerrarMesContable anida hasta 7 niveles (umbral configurado: 3) \u2014 dificil de razonar y de testear al migrar."
+    },
+    {
+      "DetectorId": "long-routine",
+      "Severity": "medium",
+      "ModuleName": "cnt_cierremes.prg",
+      "RoutineName": "CerrarMesContable",
+      "Line": 17,
+      "Message": "CerrarMesContable tiene 66 lineas (umbral configurado: 50) \u2014 candidata a dividir antes de migrar."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cnt_reversarasiento.prg",
+      "RoutineName": "ReversarAsiento",
+      "Line": 8,
+      "Message": "SQL DELETE embebido directamente en ReversarAsiento (linea 8) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cnt_reversarasiento.prg",
+      "RoutineName": "ReversarAsiento",
+      "Line": 9,
+      "Message": "SQL INSERT embebido directamente en ReversarAsiento (linea 9) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "inv_kardex.prg",
+      "RoutineName": "ActualizarKardex",
+      "Line": 64,
+      "Message": "SQL UPDATE embebido directamente en ActualizarKardex (linea 64) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "inv_kardex.prg",
+      "RoutineName": "ActualizarKardex",
+      "Line": 65,
+      "Message": "SQL INSERT embebido directamente en ActualizarKardex (linea 65) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "deep-nesting",
+      "Severity": "medium",
+      "ModuleName": "inv_kardex.prg",
+      "RoutineName": "ActualizarKardex",
+      "Line": 35,
+      "Message": "ActualizarKardex anida hasta 5 niveles (umbral configurado: 3) \u2014 dificil de razonar y de testear al migrar."
+    },
+    {
+      "DetectorId": "long-routine",
+      "Severity": "medium",
+      "ModuleName": "inv_kardex.prg",
+      "RoutineName": "ActualizarKardex",
+      "Line": 15,
+      "Message": "ActualizarKardex tiene 59 lineas (umbral configurado: 50) \u2014 candidata a dividir antes de migrar."
+    },
+    {
+      "DetectorId": "goto",
+      "Severity": "low",
+      "ModuleName": "inv_kardex.prg",
+      "RoutineName": "ActualizarKardex",
+      "Line": 20,
+      "Message": "GOTO/GO detectado en ActualizarKardex (linea 20). En VFP esto casi siempre navega registros de tabla (GOTO TOP/BOTTOM/n), no es un salto de control de flujo \u2014 revisar manualmente antes de tratarlo como riesgo real."
+    },
+    {
+      "DetectorId": "goto",
+      "Severity": "low",
+      "ModuleName": "inv_kardex.prg",
+      "RoutineName": "ActualizarKardex",
+      "Line": 73,
+      "Message": "GOTO/GO detectado en ActualizarKardex (linea 73). En VFP esto casi siempre navega registros de tabla (GOTO TOP/BOTTOM/n), no es un salto de control de flujo \u2014 revisar manualmente antes de tratarlo como riesgo real."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "inv_alertastock.prg",
+      "RoutineName": "GenerarAlertaStock",
+      "Line": 5,
+      "Message": "SQL SELECT embebido directamente en GenerarAlertaStock (linea 5) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "inv_revaluarstock.prg",
+      "RoutineName": "RevaluarStockMensual",
+      "Line": 7,
+      "Message": "SQL UPDATE embebido directamente en RevaluarStockMensual (linea 7) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "inv_revaluarstock.prg",
+      "RoutineName": "RevaluarStockMensual",
+      "Line": 8,
+      "Message": "SQL INSERT embebido directamente en RevaluarStockMensual (linea 8) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "cat_categorias.prg",
+      "RoutineName": "ListarCategorias",
+      "Line": 14,
+      "Message": "SQL SELECT embebido directamente en ListarCategorias (linea 14) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "cat_productos_consulta.prg",
+      "RoutineName": "BuscarProducto",
+      "Line": 5,
+      "Message": "SQL SELECT embebido directamente en BuscarProducto (linea 5) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cat_clientes_alta.prg",
+      "RoutineName": "AltaCliente",
+      "Line": 13,
+      "Message": "SQL INSERT embebido directamente en AltaCliente (linea 13) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "cat_proveedores_consulta.prg",
+      "RoutineName": "BuscarProveedor",
+      "Line": 5,
+      "Message": "SQL SELECT embebido directamente en BuscarProveedor (linea 5) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "cat_clientes_consulta.prg",
+      "RoutineName": "BuscarCliente",
+      "Line": 5,
+      "Message": "SQL SELECT embebido directamente en BuscarCliente (linea 5) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cat_proveedores_alta.prg",
+      "RoutineName": "AltaProveedor",
+      "Line": 8,
+      "Message": "SQL INSERT embebido directamente en AltaProveedor (linea 8) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cat_productos_alta.prg",
+      "RoutineName": "AltaProducto",
+      "Line": 8,
+      "Message": "SQL INSERT embebido directamente en AltaProducto (linea 8) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cxc_registrarpago.prg",
+      "RoutineName": "RegistrarPago",
+      "Line": 6,
+      "Message": "SQL INSERT embebido directamente en RegistrarPago (linea 6) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cxc_registrarpago.prg",
+      "RoutineName": "RegistrarPago",
+      "Line": 8,
+      "Message": "SQL UPDATE embebido directamente en RegistrarPago (linea 8) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cxc_conciliacion.prg",
+      "RoutineName": "ConciliarPagos",
+      "Line": 10,
+      "Message": "SQL UPDATE embebido directamente en ConciliarPagos (linea 10) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "cxc_antiguedadsaldos.prg",
+      "RoutineName": "ReporteAntiguedadSaldos",
+      "Line": 17,
+      "Message": "SQL SELECT embebido directamente en ReporteAntiguedadSaldos (linea 17) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "high",
+      "ModuleName": "cxc_antiguedadsaldos.prg",
+      "RoutineName": "ReporteAntiguedadSaldos",
+      "Line": 54,
+      "Message": "SQL INSERT embebido directamente en ReporteAntiguedadSaldos (linea 54) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    },
+    {
+      "DetectorId": "deep-nesting",
+      "Severity": "high",
+      "ModuleName": "cxc_antiguedadsaldos.prg",
+      "RoutineName": "ReporteAntiguedadSaldos",
+      "Line": 37,
+      "Message": "ReporteAntiguedadSaldos anida hasta 8 niveles (umbral configurado: 3) \u2014 dificil de razonar y de testear al migrar."
+    },
+    {
+      "DetectorId": "embedded-sql",
+      "Severity": "medium",
+      "ModuleName": "cxc_calcularsaldo.prg",
+      "RoutineName": "CalcularSaldoCliente",
+      "Line": 5,
+      "Message": "SQL SELECT embebido directamente en CalcularSaldoCliente (linea 5) \u2014 sin capa de acceso a datos que aislar durante la migracion."
+    }
+  ],
+  "Risk": {
+    "Routines": [
+      {
+        "ModuleName": "vta_generarfactura.prg",
+        "RoutineName": "GenerarFactura",
+        "NormalizedScore": 0.8396270396270396,
+        "EstimatedHours": 20,
+        "Breakdown": {
+          "ComplexityNorm": 0.6153846153846154,
+          "CouplingNorm": 1,
+          "PatternsNorm": 0.9333333333333333,
+          "LocNorm": 0.9393939393939394
+        }
+      },
+      {
+        "ModuleName": "inv_kardex.prg",
+        "RoutineName": "ActualizarKardex",
+        "NormalizedScore": 0.8090909090909091,
+        "EstimatedHours": 20,
+        "Breakdown": {
+          "ComplexityNorm": 1,
+          "CouplingNorm": 0.5,
+          "PatternsNorm": 0.8,
+          "LocNorm": 0.8939393939393939
+        }
+      },
+      {
+        "ModuleName": "cnt_cierremes.prg",
+        "RoutineName": "CerrarMesContable",
+        "NormalizedScore": 0.7653846153846154,
+        "EstimatedHours": 12,
+        "Breakdown": {
+          "ComplexityNorm": 0.6153846153846154,
+          "CouplingNorm": 0.6,
+          "PatternsNorm": 1,
+          "LocNorm": 1
+        }
+      },
+      {
+        "ModuleName": "cxc_antiguedadsaldos.prg",
+        "RoutineName": "ReporteAntiguedadSaldos",
+        "NormalizedScore": 0.5684731934731935,
+        "EstimatedHours": 6,
+        "Breakdown": {
+          "ComplexityNorm": 0.7692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.5333333333333333,
+          "LocNorm": 0.6060606060606061
+        }
+      },
+      {
+        "ModuleName": "cnt_generarasiento.prg",
+        "RoutineName": "GenerarAsientoContable",
+        "NormalizedScore": 0.3243006993006993,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.6,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.13636363636363635
+        }
+      },
+      {
+        "ModuleName": "util_logmensaje.prg",
+        "RoutineName": "LogMensaje",
+        "NormalizedScore": 0.25646853146853144,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.9,
+          "PatternsNorm": 0,
+          "LocNorm": 0.030303030303030304
+        }
+      },
+      {
+        "ModuleName": "inv_revaluarstock.prg",
+        "RoutineName": "RevaluarStockMensual",
+        "NormalizedScore": 0.24702797202797203,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.12121212121212122
+        }
+      },
+      {
+        "ModuleName": "cat_clientes_alta.prg",
+        "RoutineName": "AltaCliente",
+        "NormalizedScore": 0.2353146853146853,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.23076923076923078,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.19696969696969696
+        }
+      },
+      {
+        "ModuleName": "cxc_registrarpago.prg",
+        "RoutineName": "RegistrarPago",
+        "NormalizedScore": 0.2152097902097902,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.07575757575757576
+        }
+      },
+      {
+        "ModuleName": "cxc_conciliacion.prg",
+        "RoutineName": "ConciliarPagos",
+        "NormalizedScore": 0.2057692307692308,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.23076923076923078,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.16666666666666666
+        }
+      },
+      {
+        "ModuleName": "cnt_reversarasiento.prg",
+        "RoutineName": "ReversarAsiento",
+        "NormalizedScore": 0.19475524475524475,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.10606060606060606
+        }
+      },
+      {
+        "ModuleName": "rpt_resumenejecutivo.prg",
+        "RoutineName": "ReporteResumenEjecutivo",
+        "NormalizedScore": 0.1882867132867133,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.07575757575757576
+        }
+      },
+      {
+        "ModuleName": "vta_calcularimpuestos.prg",
+        "RoutineName": "CalcularImpuestos",
+        "NormalizedScore": 0.16905594405594404,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.3076923076923077,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0,
+          "LocNorm": 0.24242424242424243
+        }
+      },
+      {
+        "ModuleName": "vta_notacreditogenerar.prg",
+        "RoutineName": "GenerarNotaCredito",
+        "NormalizedScore": 0.16555944055944058,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.09090909090909091
+        }
+      },
+      {
+        "ModuleName": "cxc_calcularsaldo.prg",
+        "RoutineName": "CalcularSaldoCliente",
+        "NormalizedScore": 0.1648018648018648,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.4,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.030303030303030304
+        }
+      },
+      {
+        "ModuleName": "inv_calcularvalor.prg",
+        "RoutineName": "CalcularValorStock",
+        "NormalizedScore": 0.14702797202797202,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0,
+          "LocNorm": 0.12121212121212122
+        }
+      },
+      {
+        "ModuleName": "cat_proveedores_alta.prg",
+        "RoutineName": "AltaProveedor",
+        "NormalizedScore": 0.14475524475524473,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.10606060606060606
+        }
+      },
+      {
+        "ModuleName": "cat_productos_alta.prg",
+        "RoutineName": "AltaProducto",
+        "NormalizedScore": 0.14475524475524473,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.10606060606060606
+        }
+      },
+      {
+        "ModuleName": "rpt_clientesmorosos.prg",
+        "RoutineName": "ReporteClientesMorosos",
+        "NormalizedScore": 0.143997668997669,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.045454545454545456
+        }
+      },
+      {
+        "ModuleName": "inv_validarminimo.prg",
+        "RoutineName": "ValidarStockMinimo",
+        "NormalizedScore": 0.14248251748251747,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0,
+          "LocNorm": 0.09090909090909091
+        }
+      },
+      {
+        "ModuleName": "inv_alertastock.prg",
+        "RoutineName": "GenerarAlertaStock",
+        "NormalizedScore": 0.14207459207459205,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.045454545454545456
+        }
+      },
+      {
+        "ModuleName": "cat_productos_consulta.prg",
+        "RoutineName": "BuscarProducto",
+        "NormalizedScore": 0.1398018648018648,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.030303030303030304
+        }
+      },
+      {
+        "ModuleName": "cat_clientes_consulta.prg",
+        "RoutineName": "BuscarCliente",
+        "NormalizedScore": 0.1398018648018648,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.030303030303030304
+        }
+      },
+      {
+        "ModuleName": "vta_anularfactura.prg",
+        "RoutineName": "AnularFactura",
+        "NormalizedScore": 0.13566433566433564,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.045454545454545456
+        }
+      },
+      {
+        "ModuleName": "rpt_inventariovalorizado.prg",
+        "RoutineName": "ReporteInventarioValorizado",
+        "NormalizedScore": 0.11899766899766899,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.045454545454545456
+        }
+      },
+      {
+        "ModuleName": "vta_validarcredito.prg",
+        "RoutineName": "ValidarLimiteCredito",
+        "NormalizedScore": 0.10874125874125874,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0,
+          "LocNorm": 0.045454545454545456
+        }
+      },
+      {
+        "ModuleName": "util_generarcodigo.prg",
+        "RoutineName": "GenerarCodigo",
+        "NormalizedScore": 0.10874125874125874,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0,
+          "LocNorm": 0.045454545454545456
+        }
+      },
+      {
+        "ModuleName": "util_validarruc.prg",
+        "RoutineName": "ValidarRUC",
+        "NormalizedScore": 0.1041958041958042,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "util_diashabiles.prg",
+        "RoutineName": "DiasHabiles",
+        "NormalizedScore": 0.1034965034965035,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.23076923076923078,
+          "CouplingNorm": 0,
+          "PatternsNorm": 0,
+          "LocNorm": 0.15151515151515152
+        }
+      },
+      {
+        "ModuleName": "inv_aplicardescuento.prg",
+        "RoutineName": "AplicarDescuentoVolumen",
+        "NormalizedScore": 0.09248251748251748,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0,
+          "LocNorm": 0.09090909090909091
+        }
+      },
+      {
+        "ModuleName": "cat_categorias.prg",
+        "RoutineName": "ValidarCategoria",
+        "NormalizedScore": 0.09248251748251748,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0,
+          "LocNorm": 0.09090909090909091
+        }
+      },
+      {
+        "ModuleName": "rpt_ventasporproducto.prg",
+        "RoutineName": "ReporteVentasPorProducto",
+        "NormalizedScore": 0.08752913752913753,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "util_esnumero.prg",
+        "RoutineName": "EsNumero",
+        "NormalizedScore": 0.0791958041958042,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "util_validarcedula.prg",
+        "RoutineName": "ValidarCedula",
+        "NormalizedScore": 0.0791958041958042,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "cxc_enviarrecordatorio.prg",
+        "RoutineName": "EnviarRecordatorioPago",
+        "NormalizedScore": 0.0791958041958042,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "util_formatomoneda.prg",
+        "RoutineName": "FormatearMoneda",
+        "NormalizedScore": 0.06975524475524475,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0,
+          "PatternsNorm": 0,
+          "LocNorm": 0.10606060606060606
+        }
+      },
+      {
+        "ModuleName": "cat_proveedores_consulta.prg",
+        "RoutineName": "BuscarProveedor",
+        "NormalizedScore": 0.0648018648018648,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.030303030303030304
+        }
+      },
+      {
+        "ModuleName": "vta_reportediario.prg",
+        "RoutineName": "ReporteVentasDiario",
+        "NormalizedScore": 0.06252913752913752,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "cat_categorias.prg",
+        "RoutineName": "ListarCategorias",
+        "NormalizedScore": 0.06252913752913752,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "util_formatofecha.prg",
+        "RoutineName": "FormatearFecha",
+        "NormalizedScore": 0.058741258741258746,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0,
+          "LocNorm": 0.045454545454545456
+        }
+      },
+      {
+        "ModuleName": "vta_calcularsubtotal.prg",
+        "RoutineName": "CalcularSubtotal",
+        "NormalizedScore": 0.0541958041958042,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "cnt_validarpartidadoble.prg",
+        "RoutineName": "ValidarPartidaDoble",
+        "NormalizedScore": 0.0541958041958042,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "util_limpiartexto.prg",
+        "RoutineName": "LimpiarTexto",
+        "NormalizedScore": 0.03601398601398602,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0,
+          "PatternsNorm": 0,
+          "LocNorm": 0.06060606060606061
+        }
+      },
+      {
+        "ModuleName": "cat_productos_baja.prg",
+        "RoutineName": "BajaProducto",
+        "NormalizedScore": 0.029195804195804198,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0,
+          "PatternsNorm": 0,
+          "LocNorm": 0.015151515151515152
+        }
+      },
+      {
+        "ModuleName": "util_mayusculas.prg",
+        "RoutineName": "Mayusculas",
+        "NormalizedScore": 0.029195804195804198,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0,
+          "PatternsNorm": 0,
+          "LocNorm": 0.015151515151515152
+        }
+      }
+    ],
+    "TotalEstimatedHours": 111,
+    "TopRiskRoutines": [
+      {
+        "ModuleName": "vta_generarfactura.prg",
+        "RoutineName": "GenerarFactura",
+        "NormalizedScore": 0.8396270396270396,
+        "EstimatedHours": 20,
+        "Breakdown": {
+          "ComplexityNorm": 0.6153846153846154,
+          "CouplingNorm": 1,
+          "PatternsNorm": 0.9333333333333333,
+          "LocNorm": 0.9393939393939394
+        }
+      },
+      {
+        "ModuleName": "inv_kardex.prg",
+        "RoutineName": "ActualizarKardex",
+        "NormalizedScore": 0.8090909090909091,
+        "EstimatedHours": 20,
+        "Breakdown": {
+          "ComplexityNorm": 1,
+          "CouplingNorm": 0.5,
+          "PatternsNorm": 0.8,
+          "LocNorm": 0.8939393939393939
+        }
+      },
+      {
+        "ModuleName": "cnt_cierremes.prg",
+        "RoutineName": "CerrarMesContable",
+        "NormalizedScore": 0.7653846153846154,
+        "EstimatedHours": 12,
+        "Breakdown": {
+          "ComplexityNorm": 0.6153846153846154,
+          "CouplingNorm": 0.6,
+          "PatternsNorm": 1,
+          "LocNorm": 1
+        }
+      },
+      {
+        "ModuleName": "cxc_antiguedadsaldos.prg",
+        "RoutineName": "ReporteAntiguedadSaldos",
+        "NormalizedScore": 0.5684731934731935,
+        "EstimatedHours": 6,
+        "Breakdown": {
+          "ComplexityNorm": 0.7692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.5333333333333333,
+          "LocNorm": 0.6060606060606061
+        }
+      },
+      {
+        "ModuleName": "cnt_generarasiento.prg",
+        "RoutineName": "GenerarAsientoContable",
+        "NormalizedScore": 0.3243006993006993,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.6,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.13636363636363635
+        }
+      },
+      {
+        "ModuleName": "util_logmensaje.prg",
+        "RoutineName": "LogMensaje",
+        "NormalizedScore": 0.25646853146853144,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.9,
+          "PatternsNorm": 0,
+          "LocNorm": 0.030303030303030304
+        }
+      },
+      {
+        "ModuleName": "inv_revaluarstock.prg",
+        "RoutineName": "RevaluarStockMensual",
+        "NormalizedScore": 0.24702797202797203,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.12121212121212122
+        }
+      },
+      {
+        "ModuleName": "cat_clientes_alta.prg",
+        "RoutineName": "AltaCliente",
+        "NormalizedScore": 0.2353146853146853,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.23076923076923078,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.19696969696969696
+        }
+      },
+      {
+        "ModuleName": "cxc_registrarpago.prg",
+        "RoutineName": "RegistrarPago",
+        "NormalizedScore": 0.2152097902097902,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.07575757575757576
+        }
+      },
+      {
+        "ModuleName": "cxc_conciliacion.prg",
+        "RoutineName": "ConciliarPagos",
+        "NormalizedScore": 0.2057692307692308,
+        "EstimatedHours": 3,
+        "Breakdown": {
+          "ComplexityNorm": 0.23076923076923078,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.16666666666666666
+        }
+      },
+      {
+        "ModuleName": "cnt_reversarasiento.prg",
+        "RoutineName": "ReversarAsiento",
+        "NormalizedScore": 0.19475524475524475,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.10606060606060606
+        }
+      },
+      {
+        "ModuleName": "rpt_resumenejecutivo.prg",
+        "RoutineName": "ReporteResumenEjecutivo",
+        "NormalizedScore": 0.1882867132867133,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0.4,
+          "LocNorm": 0.07575757575757576
+        }
+      },
+      {
+        "ModuleName": "vta_calcularimpuestos.prg",
+        "RoutineName": "CalcularImpuestos",
+        "NormalizedScore": 0.16905594405594404,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.3076923076923077,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0,
+          "LocNorm": 0.24242424242424243
+        }
+      },
+      {
+        "ModuleName": "vta_notacreditogenerar.prg",
+        "RoutineName": "GenerarNotaCredito",
+        "NormalizedScore": 0.16555944055944058,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.09090909090909091
+        }
+      },
+      {
+        "ModuleName": "cxc_calcularsaldo.prg",
+        "RoutineName": "CalcularSaldoCliente",
+        "NormalizedScore": 0.1648018648018648,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.4,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.030303030303030304
+        }
+      },
+      {
+        "ModuleName": "inv_calcularvalor.prg",
+        "RoutineName": "CalcularValorStock",
+        "NormalizedScore": 0.14702797202797202,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0,
+          "LocNorm": 0.12121212121212122
+        }
+      },
+      {
+        "ModuleName": "cat_proveedores_alta.prg",
+        "RoutineName": "AltaProveedor",
+        "NormalizedScore": 0.14475524475524473,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.10606060606060606
+        }
+      },
+      {
+        "ModuleName": "cat_productos_alta.prg",
+        "RoutineName": "AltaProducto",
+        "NormalizedScore": 0.14475524475524473,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.1,
+          "PatternsNorm": 0.2,
+          "LocNorm": 0.10606060606060606
+        }
+      },
+      {
+        "ModuleName": "rpt_clientesmorosos.prg",
+        "RoutineName": "ReporteClientesMorosos",
+        "NormalizedScore": 0.143997668997669,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.2,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.045454545454545456
+        }
+      },
+      {
+        "ModuleName": "inv_validarminimo.prg",
+        "RoutineName": "ValidarStockMinimo",
+        "NormalizedScore": 0.14248251748251747,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.15384615384615385,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0,
+          "LocNorm": 0.09090909090909091
+        }
+      },
+      {
+        "ModuleName": "inv_alertastock.prg",
+        "RoutineName": "GenerarAlertaStock",
+        "NormalizedScore": 0.14207459207459205,
+        "EstimatedHours": 1,
+        "Breakdown": {
+          "ComplexityNorm": 0.07692307692307693,
+          "CouplingNorm": 0.3,
+          "PatternsNorm": 0.13333333333333333,
+          "LocNorm": 0.045454545454545456
+        }
+      }
+    ],
+    "TargetCoveragePercent": 0.75,
+    "ActualCoveragePercent": 0.7573794710076985
+  },
+  "Failures": []
+}
